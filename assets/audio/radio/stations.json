@@ -1,0 +1,427 @@
+{
+ "stations": [
+  {
+   "id": "jazz",
+   "name": "Biscayne Jazz",
+   "tracks": [
+    {
+     "file": "/assets/audio/radio/jazz/00_Sunny_San_Francisco_Oakwood_Station.mp3",
+     "title": "Sunny San Francisco",
+     "artist": "Oakwood Station"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/01_Take_a_Ride_Scientific.mp3",
+     "title": "Take a Ride",
+     "artist": "Scientific"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/02_New_Shoes_Golden_Age_Radio.mp3",
+     "title": "New Shoes",
+     "artist": "Golden Age Radio"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/03_Mosaic_Mist_Dusty_Decks.mp3",
+     "title": "Mosaic Mist",
+     "artist": "Dusty Decks"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/04_Louis_Adrien_Bouncing_to_the_Bop.mp3",
+     "title": "Louis Adrien",
+     "artist": "Bouncing to the Bop"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/05_Himalayan_Spell_Ennio_Mano.mp3",
+     "title": "Himalayan Spell",
+     "artist": "Ennio Mano"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/06_Ori_Kaplan_La_Rouge.mp3",
+     "title": "Ori Kaplan",
+     "artist": "La Rouge"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/07_Semo_Caipirinha.mp3",
+     "title": "Semo",
+     "artist": "Caipirinha"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/08_Ziv_Moran_Swing_Force.mp3",
+     "title": "Ziv Moran",
+     "artist": "Swing Force"
+    },
+    {
+     "file": "/assets/audio/radio/jazz/09_Special_Sauce_Daniel_Fridell.mp3",
+     "title": "Special Sauce",
+     "artist": "Daniel Fridell"
+    }
+   ]
+  },
+  {
+   "id": "hiphop",
+   "name": "Hot 305 Hip-Hop",
+   "tracks": [
+    {
+     "file": "/assets/audio/radio/hiphop/00_Urban_Vlog_Beat.mp3",
+     "title": "Urban Vlog Beat",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/01_Lit_Trap_Drill.mp3",
+     "title": "Lit Trap Drill",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/02_RNA_Katori_Walker.mp3",
+     "title": "RNA",
+     "artist": "Katori Walker"
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/03_I_Am_Nothing_Heyson.mp3",
+     "title": "I Am Nothing",
+     "artist": "Heyson"
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/04_Gangster_s_Delight_Aesyme.mp3",
+     "title": "Gangster's Delight",
+     "artist": "Aesyme"
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/05_Vic_Sage_Big_Leagues.mp3",
+     "title": "Vic Sage",
+     "artist": "Big Leagues"
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/06_Lit_HipHop_Beat.mp3",
+     "title": "Lit HipHop Beat",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/07_Matrix_BLUE_STEEL.mp3",
+     "title": "Matrix",
+     "artist": "BLUE STEEL"
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/08_Lit_Trap_Beat.mp3",
+     "title": "Lit Trap Beat",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/hiphop/09_Byrd_HDBeenDope.mp3",
+     "title": "Byrd",
+     "artist": "HDBeenDope"
+    }
+   ]
+  },
+  {
+   "id": "rock",
+   "name": "Causeway Rock",
+   "tracks": [
+    {
+     "file": "/assets/audio/radio/rock/00_Whistle_Joyride.mp3",
+     "title": "Whistle Joyride",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/rock/01_Happy_Rock.mp3",
+     "title": "Happy Rock",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/rock/02_Ziv_Moran_Inhalation.mp3",
+     "title": "Ziv Moran",
+     "artist": "Inhalation"
+    },
+    {
+     "file": "/assets/audio/radio/rock/03_Powerful_Energy_Upbeat_Rock_Advertising_Music.mp3",
+     "title": "Powerful Energy Upbeat Rock Advertising Music",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/rock/04_Upbeat_Rock.mp3",
+     "title": "Upbeat Rock",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/rock/05_RocknStock_Move_and_Fun.mp3",
+     "title": "RocknStock",
+     "artist": "Move and Fun"
+    },
+    {
+     "file": "/assets/audio/radio/rock/06_Fast_Upbeat_Rock.mp3",
+     "title": "Fast Upbeat Rock",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/rock/07_Ruthless_Glow_Andreas_Boldt.mp3",
+     "title": "Ruthless Glow",
+     "artist": "Andreas Boldt"
+    },
+    {
+     "file": "/assets/audio/radio/rock/08_Dani_Jalali_Need_a_Lover_Instrumental_version.mp3",
+     "title": "Dani Jalali",
+     "artist": "Need a Lover"
+    },
+    {
+     "file": "/assets/audio/radio/rock/09_Upbeat_Pop_Rock.mp3",
+     "title": "Upbeat Pop Rock",
+     "artist": ""
+    }
+   ]
+  },
+  {
+   "id": "synthwave",
+   "name": "Flamingo FM",
+   "tracks": [
+    {
+     "file": "/assets/audio/radio/synthwave/00_80s_Mystical_Short.mp3",
+     "title": "80s Mystical Short",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/01_Science_Boy_Ponder.mp3",
+     "title": "Science Boy",
+     "artist": "Ponder"
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/02_Matter_Ponder.mp3",
+     "title": "Matter",
+     "artist": "Ponder"
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/03_Origins_Ponder.mp3",
+     "title": "Origins",
+     "artist": "Ponder"
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/04_Nightwaves_Heath_Cantu.mp3",
+     "title": "Nightwaves",
+     "artist": "Heath Cantu"
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/05_Feeling_Alright_Gavin_Luke.mp3",
+     "title": "Feeling Alright",
+     "artist": "Gavin Luke"
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/06_Stranger_Things.mp3",
+     "title": "Stranger Things",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/07_Press_X_Twice_Lexica.mp3",
+     "title": "Press X Twice",
+     "artist": "Lexica"
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/08_Midnight_Highway_Coma_Svensson.mp3",
+     "title": "Midnight Highway",
+     "artist": "Coma Svensson"
+    },
+    {
+     "file": "/assets/audio/radio/synthwave/09_Midnight_Highway_Coma_Svensson.mp3",
+     "title": "Midnight Highway",
+     "artist": "Coma Svensson"
+    }
+   ]
+  },
+  {
+   "id": "edm",
+   "name": "Bass Coast EDM",
+   "tracks": [
+    {
+     "file": "/assets/audio/radio/edm/00_Chill_Repetitive_Slow_House_AI.mp3",
+     "title": "Chill Repetitive Slow House",
+     "artist": "AI"
+    },
+    {
+     "file": "/assets/audio/radio/edm/01_POWER.mp3",
+     "title": "POWER",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/edm/02_As_My_Pockets_Grow_Bigger_Hell_Nasty.mp3",
+     "title": "As My Pockets Grow Bigger",
+     "artist": "Hell Nasty"
+    },
+    {
+     "file": "/assets/audio/radio/edm/03_Steppin_in_the_Club_Donell_Mase.mp3",
+     "title": "Steppin' in the Club",
+     "artist": "Donell Mase"
+    },
+    {
+     "file": "/assets/audio/radio/edm/04_Hype_STRLGHT.mp3",
+     "title": "Hype",
+     "artist": "STRLGHT"
+    },
+    {
+     "file": "/assets/audio/radio/edm/05_War_Cry_Taelimb.mp3",
+     "title": "War Cry",
+     "artist": "Taelimb"
+    },
+    {
+     "file": "/assets/audio/radio/edm/06_Envy_AGST.mp3",
+     "title": "Envy",
+     "artist": "AGST"
+    },
+    {
+     "file": "/assets/audio/radio/edm/07_Quinten_Coblentz_Just_the_Beginning.mp3",
+     "title": "Quinten Coblentz",
+     "artist": "Just the Beginning"
+    },
+    {
+     "file": "/assets/audio/radio/edm/08_Freeze_Tag_SEON.mp3",
+     "title": "Freeze Tag",
+     "artist": "SEON"
+    },
+    {
+     "file": "/assets/audio/radio/edm/09_The_Under_World_PW.mp3",
+     "title": "The Under World",
+     "artist": "PW"
+    }
+   ]
+  },
+  {
+   "id": "funk",
+   "name": "Ocean Drive Funk",
+   "tracks": [
+    {
+     "file": "/assets/audio/radio/funk/00_Funk_Drums_Short.mp3",
+     "title": "Funk Drums",
+     "artist": "Short"
+    },
+    {
+     "file": "/assets/audio/radio/funk/01_Food_4.mp3",
+     "title": "Food 4",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/funk/02_Food_1.mp3",
+     "title": "Food 1",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/funk/03_Out_of_Flux_CHONKLAP.mp3",
+     "title": "Out of Flux",
+     "artist": "CHONKLAP"
+    },
+    {
+     "file": "/assets/audio/radio/funk/04_Food_2.mp3",
+     "title": "Food 2",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/funk/05_Funk_House_Chill_AI.mp3",
+     "title": "Funk House Chill",
+     "artist": "AI"
+    },
+    {
+     "file": "/assets/audio/radio/funk/06_Extra_Fries_The_Fly_Guy_Five.mp3",
+     "title": "Extra Fries",
+     "artist": "The Fly Guy Five"
+    },
+    {
+     "file": "/assets/audio/radio/funk/07_Food_3.mp3",
+     "title": "Food 3",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/funk/08_On_the_Up_Shiver_Disk.mp3",
+     "title": "On the Up",
+     "artist": "Shiver Disk"
+    },
+    {
+     "file": "/assets/audio/radio/funk/09_Yarin_Primak_Galaxy_Groove.mp3",
+     "title": "Yarin Primak",
+     "artist": "Galaxy Groove"
+    }
+   ]
+  },
+  {
+   "id": "lofi",
+   "name": "Pastel Wave Lo-Fi",
+   "tracks": [
+    {
+     "file": "/assets/audio/radio/lofi/00_Future_Chillout_Beat.mp3",
+     "title": "Future Chillout Beat",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/lofi/01_Relaxing_Lofi.mp3",
+     "title": "Relaxing Lofi",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/lofi/02_Lofi_Urban_Chillout.mp3",
+     "title": "Lofi Urban Chillout",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/lofi/03_Stagnant_Timothy_Infinite.mp3",
+     "title": "Stagnant",
+     "artist": "Timothy Infinite"
+    },
+    {
+     "file": "/assets/audio/radio/lofi/04_Mango_Fizz_Jobii.mp3",
+     "title": "Mango Fizz",
+     "artist": "Jobii"
+    },
+    {
+     "file": "/assets/audio/radio/lofi/05_Chill_LoFi_Beat.mp3",
+     "title": "Chill LoFi Beat",
+     "artist": ""
+    },
+    {
+     "file": "/assets/audio/radio/lofi/06_Humid_Timothy_Infinite.mp3",
+     "title": "Humid",
+     "artist": "Timothy Infinite"
+    },
+    {
+     "file": "/assets/audio/radio/lofi/07_Hype_Stickers_Dusty_Decks.mp3",
+     "title": "Hype Stickers",
+     "artist": "Dusty Decks"
+    },
+    {
+     "file": "/assets/audio/radio/lofi/08_Freshly_Squeezed_Matt_Large.mp3",
+     "title": "Freshly Squeezed",
+     "artist": "Matt Large"
+    },
+    {
+     "file": "/assets/audio/radio/lofi/09_Let_It_Flow_Scientific.mp3",
+     "title": "Let It Flow",
+     "artist": "Scientific"
+    }
+   ]
+  },
+  {
+   "id": "latin",
+   "name": "Calle Ocho Tropical",
+   "tracks": [
+    {
+     "file": "/assets/audio/radio/latin/00_Takiti_Lawd_Ito.mp3",
+     "title": "Takiti",
+     "artist": "Lawd Ito"
+    },
+    {
+     "file": "/assets/audio/radio/latin/01_Igor_Vitte_Malibu.mp3",
+     "title": "Igor Vitte",
+     "artist": "Malibu"
+    },
+    {
+     "file": "/assets/audio/radio/latin/02_Vacation_Mode_Rocket_Jr.mp3",
+     "title": "Vacation Mode",
+     "artist": "Rocket Jr"
+    },
+    {
+     "file": "/assets/audio/radio/latin/03_Grapefruit_Timothy_Infinite.mp3",
+     "title": "Grapefruit",
+     "artist": "Timothy Infinite"
+    },
+    {
+     "file": "/assets/audio/radio/latin/04_Wesley_Winn_I_B_U_All_My_Life.mp3",
+     "title": "Wesley Winn",
+     "artist": "I B U All My Life"
+    }
+   ]
+  }
+ ]
+}

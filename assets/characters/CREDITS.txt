@@ -1,0 +1,19 @@
+Character models & animations — all CC0 (public domain), by Quaternius (quaternius.com), downloaded from poly.pizza:
+ Ultimate Animated Character Pack (rig "CharacterArmature", 24 clips):
+  casual.glb      https://poly.pizza/m/kZ3DmIoGip  (Casual Character)  -> player base (recoloured + sunglasses/chain added in code)
+  beach.glb       https://poly.pizza/m/DojKLcO34E  (Beach Character)
+  swat.glb        https://poly.pizza/m/Btfn3G5Xv4  (SWAT)  -> police (recoloured navy)
+  worker.glb      https://poly.pizza/m/Yg2bQZO6Hj  (Worker)
+  hoodie.glb      https://poly.pizza/m/gKLBoRsyKe  (Hoodie Character)
+  punk.glb        https://poly.pizza/m/BTALZymknF  (Punk)
+  punk2.glb       https://poly.pizza/m/djXoqejw6w  (Punk)
+  adventurer.glb  https://poly.pizza/m/5EGWBMpuXq  (Adventurer)
+  adventurer2.glb https://poly.pizza/m/ZwF0K7WBmu  (Adventurer)
+  business.glb    https://poly.pizza/m/JFrLIKqvCH  (Business Man)
+ Animated Men/Women pack (rig "HumanArmature", 11 clips):
+  man.glb          https://poly.pizza/m/HMnuH5geEG (Man)
+  mansuit.glb      https://poly.pizza/m/mQnGoME1ez (Man in Suit)
+  woman_casual.glb https://poly.pizza/m/jpKRgGDxhk (Woman Casual)
+  woman_tank.glb   https://poly.pizza/m/XqzeZGB7iU (Woman in Tank Top)
+  woman_dress.glb  https://poly.pizza/m/zMyPlQXBzq (Woman in Dress)
+  woman_jacket.glb https://poly.pizza/m/AQsd9ngvKU (Woman)

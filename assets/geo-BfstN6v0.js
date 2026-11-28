@@ -1,0 +1,1 @@
+var e={south:25.745,west:-80.215,north:25.805,east:-80.12},t={lat:(e.south+e.north)/2,lon:(e.west+e.east)/2},n=6378137,r=Math.cos(t.lat*Math.PI/180);function i(e,i){return[(i-t.lon)*Math.PI/180*n*r,-(e-t.lat)*Math.PI/180*n]}function a(e,i){let a=t.lon+e/(n*r)*180/Math.PI;return[t.lat-i/n*180/Math.PI,a]}var o=.6;export{a as i,o as n,i as r,e as t};

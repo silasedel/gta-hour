@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SUNBURN: Magic City</title>
+<style>html,body{background:#000;height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;overflow:hidden}vite-error-overlay{display:none!important}#app{position:fixed;inset:0}#app canvas{width:100%;height:100%;display:block}#ui{pointer-events:none;z-index:10;position:fixed;inset:0}#loading{z-index:100;color:#fff;background:radial-gradient(at 50% 120%,#ff3d7f 0%,#5b1b6b 35%,#0b0820 75%);flex-direction:column;justify-content:center;align-items:center;transition:opacity .8s;display:flex;position:fixed;inset:0}#loading h1{letter-spacing:6px;background:linear-gradient(#fff 0%,#ffd36e 45%,#ff4fa0 100%);color:#0000;filter:drop-shadow(0 0 18px #ff50a099);-webkit-background-clip:text;margin:0;font-size:72px;font-style:italic;font-weight:900}#loading h2{letter-spacing:12px;color:#7ff3ff;margin:6px 0 40px;font-size:16px;font-weight:600}#loadbar{background:#ffffff26;border-radius:3px;width:420px;height:6px;overflow:hidden}#loadfill{background:linear-gradient(90deg,#7ff3ff,#ff4fa0);width:0;height:100%;transition:width .2s}#loadtext{opacity:.8;letter-spacing:1px;margin-top:12px;font-size:13px}</style>
+  <script>
+// GitHub Pages hosts this under /gta-hour/, so rewrite root paths like '/assets/...' and '/data/...'
+// and rebuild data/city.bin from its split parts (GitHub limits files to 100 MB).
+(function () {
+  var base = new URL('.', location.href).pathname;
+  var isRoot = function (p) { return p.indexOf('/assets/') === 0 || p.indexOf('/data/') === 0; };
+  var fix = function (u) { return typeof u === 'string' && base !== '/' && isRoot(u) ? base + u.slice(1) : u; };
+  var fixAbs = function (u) { try { var x = new URL(u, location.href); if (base !== '/' && x.origin === location.origin && isRoot(x.pathname)) return base + x.pathname.slice(1) + x.search; } catch (e) {} return null; };
+  var of = window.fetch;
+  window.fetch = function (input, init) {
+    if (typeof input === 'string') input = fix(input);
+    else if (input instanceof URL) { var a = fixAbs(input.href); if (a) input = a; }
+    else if (input && input.url) { var r = fixAbs(input.url); if (r) input = new Request(r, input); }
+    var href = typeof input === 'string' ? input : (input && input.url) || '';
+    if (/\/data\/city\.bin(\?|$)/.test(href)) {
+      var p = href.replace(/\?.*$/, '');
+      return Promise.all(['aa', 'ab'].map(function (s) { return of.call(window, p + '.part' + s).then(function (r) { if (!r.ok) throw new Error('city.bin part ' + s + ' ' + r.status); return r.arrayBuffer(); }); }))
+        .then(function (bufs) { return new Response(new Blob(bufs), { status: 200, headers: { 'Content-Type': 'application/octet-stream' } }); });
+    }
+    return of.call(this, input, init);
+  };
+  var ox = XMLHttpRequest.prototype.open;
+  XMLHttpRequest.prototype.open = function (m, u) { var a = Array.prototype.slice.call(arguments); a[1] = fix(u instanceof URL ? u.href : u); return ox.apply(this, a); };
+  [HTMLImageElement, HTMLMediaElement, HTMLSourceElement].forEach(function (C) {
+    var d = Object.getOwnPropertyDescriptor(C.prototype, 'src');
+    if (d && d.set) Object.defineProperty(C.prototype, 'src', { configurable: true, get: d.get, set: function (v) { d.set.call(this, fix(v)); } });
+  });
+  var OA = window.Audio;
+  window.Audio = function (u) { return u === undefined ? new OA() : new OA(fix(u)); };
+  window.Audio.prototype = OA.prototype;
+})();
+</script>
+<script type="module" crossorigin src="/gta-hour/assets/index-BXc89ORW.js"></script>
+</head>
+<body>
+<div id="app"></div>
+<div id="ui"></div>
+<div id="loading"><h1>SUNBURN</h1><h2>MAGIC CITY</h2><div id="loadbar"><div id="loadfill"></div></div><div id="loadtext">Booting…</div></div>
+</body>
+</html>
